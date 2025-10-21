@@ -1,2 +1,2 @@
 # alpaca-name-generator
-trying to make starting projecct
+trying to make starting project
